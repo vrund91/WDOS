@@ -1,0 +1,64 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <form action="index.php" method="post">
+            <table>
+                <h1>Student Information</h1>
+                <tr>
+                    <td>StudID</td>
+                    <td><input type="text" name="txtId" required></td>
+                </tr>
+                <tr>
+                    <td>StudName</td>
+                    <td><input type="text" name="txtName" required></td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                    <td><input type="text" name="txtAddress"required></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td><input type="email" name="txtEmail"required></td>
+                </tr>
+                <tr>
+                    <td>BirthDate</td>
+                    <td><input type="date" name="txtBod"required></td>
+                </tr>
+                <tr>
+                    <td>ContactNo</td>
+                    <td><input type="number" name="txtContact"required></td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td><input type="radio" name="gender" value="Male">Male
+                    <input type="radio" name="gender" value="Female">Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Branch</td>
+                    <td>
+                        <select name="BranchSelect" required>
+                            <option name="BCA">BCA</option>
+                            <option name="BScIT">BScIT</option>
+                            <option name="MCA">MCA</option>
+                            <option name="MScIT">MScIT</option>
+                        </select>
+                    </td>
+                </tr>
+                 <tr>
+                    <td>Hobbies</td>
+                    <td><input type="checkbox" name="checkboxId[]" value="cricket">cricket
+                        <input type="checkbox" name="checkboxId[]" value="coding">coding
+                        <input type="checkbox" name="checkboxId[]" value="watching Movies/Series">watching Movies/Series
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="submit" name="btnsub" value="submit"></td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>

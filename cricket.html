@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Indian Cricket Player Form</title>
+</head>
+<body>
+
+<h2>Indian Cricket Player Information</h2>
+
+<form action="cricket.php" method="POST">
+
+<table  border="1px solid black">
+
+    <tr>
+        <td>Player ID</td>
+        <td><input type="text" name="id" required></td>
+    </tr>
+
+    <tr>
+        <td>Player Name</td>
+        <td><input type="text" name="name" required></td>
+    </tr>
+
+    <tr>
+        <td>Age</td>
+        <td><input type="number" name="age" required></td>
+    </tr>
+
+    <tr>
+        <td>Jersey Number</td>
+        <td><input type="number" name="jersey" required></td>
+    </tr>
+
+    <tr>
+        <td>Playing Role</td>
+        <td>
+            <input type="radio" name="role" value="Batsman" required> Batsman
+            <input type="radio" name="role" value="Bowler"> Bowler
+            <input type="radio" name="role" value="All-Rounder"> All-Rounder
+        </td>
+    </tr>
+
+    <tr>
+        <td>Batting Style</td>
+        <td>
+            <select name="batting_style" required>
+                <option value="Right-hand">Right-hand</option>
+                <option value="Left-hand">Left-hand</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Bowling Style</td>
+        <td>
+            <select name="bowling_style" required>
+                <option value="Fast">Fast</option>
+                <option value="Medium">Medium</option>
+                <option value="Spin">Spin</option>
+                <option value="NA">NA</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Total Matches Played</td>
+        <td><input type="number" name="matches" required></td>
+    </tr>
+
+    <tr>
+        <td colspan="2" align="center">
+            <input type="submit" value="Submit" name="btnsubmit">
+        </td>
+    </tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
